@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SparKids - Mes Tâches</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Titan+One&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="tâches.css"> 
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="../accueil/acceuil - sparkids.html"><img src="../images nécessaires/Dérivé Logo partiels.png"
+                    alt="" class="logo-navbar"></a>
+            <a href="../a propos/A propos - sparkids.html" class="pastille jaune">A Propos</a>
+            <a href="../tâches/tâches.html" class="pastille violette">Tâches</a>
+            <a href="../récompenses/récompenses.html" class="pastille rose">Récompenses</a>
+            <a href="" class="pastille verte" id="btn-abonnements">Abonnements</a>
+            <p>|</p>
+            <div class="barre-recherche" id="btn-recherche">
+                <span>Recherche 🪄</span>
+            </div>
+        </nav>
+
+        <div class="profil-utilisateur" id="btn-contact"> 
+            <img src="../images nécessaires/contact.png" alt="page de contact" width="40px">
+        </div>
+    </header>
+<main>
+    
+    <div id="taches-invite">
+        <p class="disclaimer">Mode Essai gratuit : Vous avez accès à 2 activités cette semaine*</p>
+
+        <div class="tableau-bord">
+            
+            <div class="colonne-taches">
+                <h2>En attente</h2>
+                <div class="zone-depot liste-taches">
+                    <div class="tache-item" draggable="true">Lire un Livre</div>
+                    <div class="tache-item" draggable="true">Faire un dessin</div>
+                </div>
+            </div>
+
+            <div class="colonne-centre">
+                <div class="groupe-accordeon">
+                    <div class="bouton-cat" style="opacity:0.6; cursor: help;" title="Version complète requise">
+                        Autres Activités <i class="fa-solid fa-lock"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="colonne-taches">
+                <h2>Réalisées</h2>
+                <div class="zone-depot liste-taches">
+                    </div>
+            </div>
+        </div>
+
+        <div style="text-align:center; margin-top:30px;">
+            <p style="color:#AC5AFE; font-weight:bold;">Envie de plus de tâches ?</p>
+            <button class="btn-assigner" id="btn-demo-inscription">Débloquer toutes les fonctionnalités</button>
+        </div>
+    </div>
+
+
+    <div id="taches-membre" style="display: none;">
+        
+        <div style="text-align: center; margin-bottom: 20px; color: #AC5AFE; font-family: 'Titan One';">
+            <h2>✨ Mode Super-Héros Activé ! ✨</h2>
+        </div>
+
+        <div class="tableau-bord">
+            
+            <div class="colonne-taches">
+                <h2>En attente</h2>
+                <div class="zone-depot liste-taches">
+                    </div>
+            </div>
+
+            <div class="colonne-centre">
+                <div class="groupe-accordeon">
+                    <div class="bouton-cat" onclick="toggleMenu('menu-activites-membre')">
+                        Activités <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div id="menu-activites-membre" class="liste-deroulante zone-depot">
+                        <div class="tache-item" draggable="true">Lire un Livre</div>
+                        <div class="tache-item" draggable="true">Faire un dessin</div>
+                        <div class="tache-item" draggable="true">Puzzle</div>
+                    </div>
+                </div>
+
+                <div class="groupe-accordeon">
+                    <div class="bouton-cat" onclick="toggleMenu('menu-menage-membre')">
+                        Tâches ménagères <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div id="menu-menage-membre" class="liste-deroulante zone-depot">
+                        <div class="tache-item" draggable="true">Ranger la chambre</div>
+                        <div class="tache-item" draggable="true">Sortir le chien</div>
+                        <div class="tache-item" draggable="true">Mettre la table</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="colonne-taches">
+                <h2>Réalisées</h2>
+                <div class="zone-depot liste-taches">
+                    <div class="tache-item" draggable="true">Faire du sport</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="zone-action">
+            <button class="btn-assigner">+ Assigner une nouvelle tâche</button>
+        </div>
+
+    </div>
+
+</main>
+    <footer>
+        <div class="logo-pied-page">
+            <div class="logo-principal petit">
+                <img src="../images nécessaires/Plan de travail 1.png" alt="logo de la marque" width="400px">
+            </div>
+            <div class="reseaux-sociaux">
+                <img src="../images nécessaires/linkedin.png" alt="" width="50px" class="icon">
+                <img src="../images nécessaires/facebook.png" alt="" width="50px" class="icon">
+                <img src="../images nécessaires/instagram - copie.heic" alt="" width="50px" class="icon">
+            </div>
+        </div>
+        
+        <div class="liens-pied-page" style="margin: 15px;">
+            <span class="pastille jaune mini">A Propos</span>
+            <span class="pastille violette mini">Tâches</span>
+            <span class="pastille rose mini">Récompenses</span>
+            <span class="pastille verte mini">Abonnements</span>
+            <span class="pastille orange mini">Recherche 🪄</span>
+        </div>
+
+        <div class="mentions-legales">
+            <a href="#">Politique de confidentialité</a>
+            <a href="#">Conditions d'utilisation</a>
+            <a href="#">Paramètres cookies</a>
+        </div>
+    </footer>
+ <!-- MODALE POUR LE MODALE ABONNEMENTS -->
+    <div id="modal-premium" class="modal-overlay abo-overlay">
+        <div class="modal-content">
+            <span class="close"><img src="../images nécessaires/fermeture.png" alt="" width="20px"></span>
+
+            <h2>Passez Premium</h2>
+
+            <div class="liste-avantages">
+                <p>Nombre de tâches illimitées</p>
+                <p>Nombre de pièces illimitées</p>
+                <p>Possibilité d’ajouter une date de fin</p>
+                <p>Nombre de récompenses illimitées</p>
+                <p>Ajouter autant de parents que nécessaire</p>
+                <p>Recevez une tablette directement chez vous</p>
+            </div>
+
+            <div class="cartes-container">
+
+                <a href="">
+                    <div class="carte-prix rose-card petite">
+                        <h3>Abonnement Mensuel</h3>
+                        <div class="prix-gros">7,99€</div>
+                    </div>
+                </a>
+
+                <div class="carte-prix rose-card grande">
+                    <h3>Abonnement Annuel</h3>
+                    <div class="prix-barre">95,88€</div>
+                    <div class="prix-gros">76,70€</div>
+                    <div class="badge-promo">Obtenez -20%</div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- MODALES POUR LA BARRE DE RECHERCHE -->
+<div id="overlay-recherche" class="search-overlay">
+    <span class="close"><img src="../images nécessaires/fermeture.png" alt="" width="20px"></span>
+    <div class="search-wrapper">
+        <input type="text" placeholder="Créer une tâche,..." class="search-input">
+        <i class="fa-solid fa-wand-magic-sparkles search-icon"></i>
+    </div>
+</div>
+<!-- MODALES POUR LE COMPTE OU S'INSCRIRE -->
+ <div id="modal-compte" class="modal-overlay">
+    <div class="modal-content compte-style">
+        <span class="close"><img src="../images nécessaires/fermeture.png" alt="" width="20px"></span>
+        
+        <h2>Mon compte</h2>
+        
+        <div class="boutons-compte-wrapper">
+            <button class="btn-compte-violet">Me connecter</button>
+            <button class="btn-compte-violet gras">Créer mon compte</button>
+        </div>
+    </div>
+</div>
+<!-- modales pour aller sur me connecter -->
+ <div id="modal-login" class="modal-overlay" style="background: #fef8eb;">
+    <span class="close-fullscreen"><img src="../images nécessaires/fermeture.png" alt="Fermer" width="25px"></span>
+
+    <div class="login-container">
+        
+        <div class="login-logo-section">
+            <img src="../images nécessaires/Plan de travail 1.png" alt="Sparkids Logo" class="logo-geant">
+        </div>
+
+        <div class="login-form-card">
+            <h2>Se connecter</h2>
+
+            <form>
+                <label>Email</label>
+                <input type="email" placeholder="Nom@gmail.com*" class="input-login">
+
+                <label>Mot de passe</label>
+                <div class="password-wrapper">
+                    <input type="password" placeholder="Mot de passe*" class="input-login">
+                    <i class="fa-solid fa-eye-slash icon-password"></i>
+                </div>
+                
+                <a href="#" class="lien-oublie">Mot de passe oublié ?</a>
+
+                <button type="button" class="btn-switch">Créer mon compte / Se connecter</button>
+
+                <button type="submit" class="btn-valider">Valider</button>
+            </form>
+
+            <div class="login-separator">Ou</div>
+
+            <div class="social-login">
+                <button class="btn-social"><img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" width="20"> </button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- modales pour s'inscrire -->
+<div id="modal-signup" class="modal-overlay" style="background: #fef8eb;">
+    <span class="close-fullscreen"><img src="../images nécessaires/fermeture.png" alt="Fermer" width="25px"></span>
+
+    <div class="login-container">
+        
+        <div class="login-logo-section">
+            <img src="../images nécessaires/Plan de travail 1.png" alt="Sparkids Logo" class="logo-geant">
+        </div>
+
+        <div class="login-form-card">
+            <h2>Créer un compte</h2>
+
+            <form>
+                <label>Prénom de l'enfant / Parent</label>
+                <input type="text" placeholder="Votre prénom" class="input-login">
+
+                <label>Email</label>
+                <input type="email" placeholder="Nom@gmail.com*" class="input-login">
+
+                <label>Mot de passe</label>
+                <div class="password-wrapper">
+                    <input type="password" placeholder="Choisissez un mot de passe*" class="input-login">
+                    <i class="fa-solid fa-eye-slash icon-password"></i>
+                </div>
+
+                <button type="button" class="btn-switch" id="lien-vers-connexion">J'ai déjà un compte / Me connecter</button>
+
+                <button type="submit" class="btn-valider">S'inscrire</button>
+            </form>
+
+            <div class="login-separator">Ou s'inscrire avec</div>
+
+            <div class="social-login">
+                <button class="btn-social"><img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" width="20"></button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- JS POUR OUVRIR ET FERMER LES MODALES -->
+<script>
+    // ============================================================
+    // --- 1. GESTION MODALE ABONNEMENTS ---
+    // ============================================================
+    const btnAbonnements = document.getElementById('btn-abonnements');
+    const modalPremium = document.getElementById('modal-premium');
+    const closePremium = modalPremium ? modalPremium.querySelector('.close') : null;
+
+    if (btnAbonnements && modalPremium) {
+        btnAbonnements.addEventListener('click', (e) => {
+            e.preventDefault();
+            modalPremium.classList.add('active');
+        });
+        if (closePremium) closePremium.addEventListener('click', () => modalPremium.classList.remove('active'));
+        window.addEventListener('click', (e) => { if (e.target === modalPremium) modalPremium.classList.remove('active'); });
+    }
+
+    // ============================================================
+    // --- 2. GESTION MODALE RECHERCHE ---
+    // ============================================================
+    const btnRecherche = document.getElementById('btn-recherche');
+    const overlayRecherche = document.getElementById('overlay-recherche');
+    const closeRecherche = overlayRecherche ? overlayRecherche.querySelector('.close') : null;
+
+    if (btnRecherche && overlayRecherche) {
+        btnRecherche.addEventListener('click', () => {
+            overlayRecherche.classList.add('active');
+            setTimeout(() => {
+                const input = overlayRecherche.querySelector('.search-input');
+                if(input) input.focus();
+            }, 100);
+        });
+        if (closeRecherche) closeRecherche.addEventListener('click', () => overlayRecherche.classList.remove('active'));
+        window.addEventListener('click', (e) => { if (e.target === overlayRecherche) overlayRecherche.classList.remove('active'); });
+    }
+
+    // ============================================================
+    // --- 3. GESTION COMPLETE : COMPTE / CONNEXION / INSCRIPTION ---
+    // ============================================================
+    
+    // A. Éléments du petit menu "Mon Compte"
+    const btnContact = document.getElementById('btn-contact');
+    const modalCompte = document.getElementById('modal-compte');
+    const closeCompte = modalCompte ? modalCompte.querySelector('.close') : null;
+    
+    // B. Éléments du grand écran "Se connecter" (LOGIN)
+    const modalLogin = document.getElementById('modal-login');
+    const closeLogin = modalLogin ? modalLogin.querySelector('.close-fullscreen') : null;
+
+    // C. Éléments du grand écran "S'inscrire" (SIGNUP) --> NOUVEAU
+    const modalSignup = document.getElementById('modal-signup');
+    const closeSignup = modalSignup ? modalSignup.querySelector('.close-fullscreen') : null;
+
+    // D. Les boutons de transition
+    // 1. Bouton "Me connecter" dans le petit menu
+    const btnVersLogin = modalCompte ? modalCompte.querySelector('.btn-compte-violet') : null;
+    // 2. Bouton "Créer mon compte" (le bouton gras) dans le petit menu --> NOUVEAU
+    const btnVersSignup = modalCompte ? modalCompte.querySelector('.btn-compte-violet.gras') : null;
+    
+    // 3. Boutons Switch (Passer de l'un à l'autre directement)
+    // (Optionnel : si tu as mis des ID ou classes spécifiques sur les boutons gris "Switch")
+    const btnSwitchToSignup = modalLogin ? modalLogin.querySelector('.btn-switch') : null;
+    const btnSwitchToLogin = modalSignup ? modalSignup.querySelector('#lien-vers-connexion') : null;
+
+
+    // --- LOGIQUE D'OUVERTURE ---
+
+    // 1. Ouvrir le petit menu profil
+    if (btnContact && modalCompte) {
+        btnContact.addEventListener('click', () => modalCompte.classList.add('active'));
+        if (closeCompte) closeCompte.addEventListener('click', () => modalCompte.classList.remove('active'));
+        window.addEventListener('click', (e) => { if (e.target === modalCompte) modalCompte.classList.remove('active'); });
+    }
+
+    // 2. Aller vers CONNEXION (Ferme le petit menu, ouvre le login)
+    if (btnVersLogin && modalLogin) {
+        btnVersLogin.addEventListener('click', () => {
+            if(modalCompte) modalCompte.classList.remove('active');
+            modalLogin.classList.add('active');
+        });
+    }
+
+    // 3. Aller vers INSCRIPTION (Ferme le petit menu, ouvre le signup) --> NOUVEAU
+    if (btnVersSignup && modalSignup) {
+        btnVersSignup.addEventListener('click', () => {
+            if(modalCompte) modalCompte.classList.remove('active');
+            modalSignup.classList.add('active');
+        });
+    }
+
+    // --- LOGIQUE DE FERMETURE DES GRANDS ECRANS ---
+
+    // Fermer Login
+    if (modalLogin) {
+        if (closeLogin) closeLogin.addEventListener('click', () => modalLogin.classList.remove('active'));
+        window.addEventListener('click', (e) => { if (e.target === modalLogin) modalLogin.classList.remove('active'); });
+    }
+
+    // Fermer Signup --> NOUVEAU
+    if (modalSignup) {
+        if (closeSignup) closeSignup.addEventListener('click', () => modalSignup.classList.remove('active'));
+        window.addEventListener('click', (e) => { if (e.target === modalSignup) modalSignup.classList.remove('active'); });
+    }
+
+    // --- BONUS : SWITCH ENTRE LES DEUX ---
+    
+    // Depuis Login vers Inscription
+    if(btnSwitchToSignup && modalSignup) {
+        btnSwitchToSignup.addEventListener('click', () => {
+            modalLogin.classList.remove('active');
+            modalSignup.classList.add('active');
+        });
+    }
+
+    // Depuis Inscription vers Login
+    if(btnSwitchToLogin && modalLogin) {
+        btnSwitchToLogin.addEventListener('click', () => {
+            modalSignup.classList.remove('active');
+            modalLogin.classList.add('active');
+        });
+    }
+</script>
+</body>
+</html>
